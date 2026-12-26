@@ -51,3 +51,26 @@ API docs: http://localhost:8000/docs
 
 ## Next steps
 Kubernetes YAML for the API, GKE, Artifact Registry and CI/CD
+
+
+Only one new project file: pg.yaml (plus README.md if you added it). So seeing the same files is expected.
+
+File	Changed for Kubernetes?
+main_db.py	No
+requirements.txt	No
+Dockerfile	No
+compose.yaml	No, and Kubernetes doesn't use it
+pg.yaml	New: describes the three database instances
+
+The other changes were made with kubectl commands, which save the settings inside the cluster, not in your folder:
+
+Creating the api deployment
+Scaling it to 3
+Pointing it at the database Secret
+
+<img width="3360" height="1128" alt="image" src="https://github.com/user-attachments/assets/79c9c6a8-e383-4a08-98aa-bbcd898b821e" />
+
+
+
+<img width="3356" height="1120" alt="image" src="https://github.com/user-attachments/assets/dc4ea7bb-f937-422f-83c2-e77611f10389" />
+
